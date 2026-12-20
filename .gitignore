@@ -1,0 +1,23 @@
+# Maven / Java derleme çıktıları
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
